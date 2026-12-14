@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationIcon>..\..\Assets\ico\logo.ico</ApplicationIcon>
+    <AssemblyName>SilverPalaceTool</AssemblyName>
+    <RootNamespace>SilverPalaceTool</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="..\..\Assets\ico\logo.png" Link="Assets/logo.png" />
+    <Resource Include="..\..\Assets\ico\logo.ico" Link="Assets/logo.ico" />
+    <None Include="..\..\native\SilverPalaceWindow.dll" Link="SilverPalaceWindow.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <EmbeddedResource Include="..\..\native\SilverPalaceWindow.dll"
+                      LogicalName="SilverPalace.Native.SilverPalaceWindow.dll" />
+  </ItemGroup>
+
+</Project>
